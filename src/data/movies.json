@@ -1,0 +1,525 @@
+[
+  {
+    "id": 1,
+    "title": "Interstellar",
+    "originalTitle": "Interstellar",
+    "year": 2014,
+    "genres": [
+      "Sci-fi",
+      "Dobrodružný"
+    ],
+    "duration": 169,
+    "rating": 8.7,
+    "director": "Christopher Nolan",
+    "cast": [
+      "Matthew McConaughey",
+      "Anne Hathaway"
+    ],
+    "country": "USA",
+    "description": "Skupina astronautov sa vydáva hľadať nový domov pre ľudstvo.",
+    "poster": "interstellar.jpg",
+    "featured": true
+  },
+  {
+    "id": 2,
+    "title": "Počiatok",
+    "originalTitle": "Inception",
+    "year": 2010,
+    "genres": [
+      "Sci-fi",
+      "Thriller"
+    ],
+    "duration": 148,
+    "rating": 8.8,
+    "director": "Christopher Nolan",
+    "cast": [
+      "Leonardo DiCaprio",
+      "Joseph Gordon-Levitt"
+    ],
+    "country": "USA",
+    "description": "Zlodej tajomstiev dostane úlohu zasadiť myšlienku do cudzieho sna.",
+    "poster": "inception.jpg",
+    "featured": true
+  },
+  {
+    "id": 3,
+    "title": "Temný rytier",
+    "originalTitle": "The Dark Knight",
+    "year": 2008,
+    "genres": [
+      "Akčný",
+      "Krimi"
+    ],
+    "duration": 152,
+    "rating": 9.0,
+    "director": "Christopher Nolan",
+    "cast": [
+      "Christian Bale",
+      "Heath Ledger"
+    ],
+    "country": "USA",
+    "description": "Batman čelí Jokerovi, ktorý ohrozuje poriadok v Gothame.",
+    "poster": "the-dark-knight.jpg",
+    "featured": true
+  },
+  {
+    "id": 4,
+    "title": "Duna: Časť druhá",
+    "originalTitle": "Dune: Part Two",
+    "year": 2024,
+    "genres": [
+      "Sci-fi",
+      "Dobrodružný"
+    ],
+    "duration": 166,
+    "rating": 8.5,
+    "director": "Denis Villeneuve",
+    "cast": [
+      "Timothée Chalamet",
+      "Zendaya"
+    ],
+    "country": "USA",
+    "description": "Paul Atreides sa spája s Fremenmi v boji o budúcnosť Arrakisu.",
+    "poster": "dune-part-two.jpg",
+    "featured": true
+  },
+  {
+    "id": 5,
+    "title": "Oppenheimer",
+    "originalTitle": "Oppenheimer",
+    "year": 2023,
+    "genres": [
+      "Dráma",
+      "Historický"
+    ],
+    "duration": 180,
+    "rating": 8.3,
+    "director": "Christopher Nolan",
+    "cast": [
+      "Cillian Murphy",
+      "Emily Blunt"
+    ],
+    "country": "USA",
+    "description": "Príbeh fyzika a morálnych dôsledkov jeho vedeckej práce.",
+    "poster": "oppenheimer.jpg",
+    "featured": true
+  },
+  {
+    "id": 6,
+    "title": "Vykúpenie z väznice Shawshank",
+    "originalTitle": "The Shawshank Redemption",
+    "year": 1994,
+    "genres": [
+      "Dráma"
+    ],
+    "duration": 142,
+    "rating": 9.3,
+    "director": "Frank Darabont",
+    "cast": [
+      "Tim Robbins",
+      "Morgan Freeman"
+    ],
+    "country": "USA",
+    "description": "Priateľstvo dvoch väzňov prináša nádej v neľahkých podmienkach.",
+    "poster": "shawshank.jpg",
+    "featured": false
+  },
+  {
+    "id": 7,
+    "title": "Forrest Gump",
+    "originalTitle": "Forrest Gump",
+    "year": 1994,
+    "genres": [
+      "Dráma",
+      "Romantický"
+    ],
+    "duration": 142,
+    "rating": 8.8,
+    "director": "Robert Zemeckis",
+    "cast": [
+      "Tom Hanks",
+      "Robin Wright"
+    ],
+    "country": "USA",
+    "description": "Dobrosrdečný muž prežíva významné udalosti americkej histórie.",
+    "poster": "forrest-gump.jpg",
+    "featured": false
+  },
+  {
+    "id": 8,
+    "title": "Matrix",
+    "originalTitle": "The Matrix",
+    "year": 1999,
+    "genres": [
+      "Sci-fi",
+      "Akčný"
+    ],
+    "duration": 136,
+    "rating": 8.7,
+    "director": "Lana Wachowski, Lilly Wachowski",
+    "cast": [
+      "Keanu Reeves",
+      "Laurence Fishburne"
+    ],
+    "country": "USA",
+    "description": "Programátor odhaľuje skutočnú povahu sveta, v ktorom žije.",
+    "poster": "matrix.jpg",
+    "featured": false
+  },
+  {
+    "id": 9,
+    "title": "Gladiátor",
+    "originalTitle": "Gladiator",
+    "year": 2000,
+    "genres": [
+      "Akčný",
+      "Historický"
+    ],
+    "duration": 155,
+    "rating": 8.5,
+    "director": "Ridley Scott",
+    "cast": [
+      "Russell Crowe",
+      "Joaquin Phoenix"
+    ],
+    "country": "USA",
+    "description": "Bývalý rímsky generál sa stáva gladiátorom a hľadá spravodlivosť.",
+    "poster": "gladiator.jpg",
+    "featured": false
+  },
+  {
+    "id": 10,
+    "title": "Parazit",
+    "originalTitle": "Parasite",
+    "year": 2019,
+    "genres": [
+      "Dráma",
+      "Thriller"
+    ],
+    "duration": 132,
+    "rating": 8.5,
+    "director": "Bong Joon-ho",
+    "cast": [
+      "Song Kang-ho",
+      "Choi Woo-shik"
+    ],
+    "country": "Južná Kórea",
+    "description": "Osudy chudobnej a bohatej rodiny sa nečakane prepoja.",
+    "poster": "parasite.jpg",
+    "featured": false
+  },
+  {
+    "id": 11,
+    "title": "Whiplash",
+    "originalTitle": "Whiplash",
+    "year": 2014,
+    "genres": [
+      "Dráma",
+      "Hudobný"
+    ],
+    "duration": 106,
+    "rating": 8.5,
+    "director": "Damien Chazelle",
+    "cast": [
+      "Miles Teller",
+      "J. K. Simmons"
+    ],
+    "country": "USA",
+    "description": "Mladý bubeník sa snaží uspieť pod vedením náročného učiteľa.",
+    "poster": "whiplash.jpg",
+    "featured": false
+  },
+  {
+    "id": 12,
+    "title": "La La Land",
+    "originalTitle": "La La Land",
+    "year": 2016,
+    "genres": [
+      "Romantický",
+      "Hudobný"
+    ],
+    "duration": 128,
+    "rating": 8.0,
+    "director": "Damien Chazelle",
+    "cast": [
+      "Ryan Gosling",
+      "Emma Stone"
+    ],
+    "country": "USA",
+    "description": "Herečka a jazzový hudobník hľadajú rovnováhu medzi láskou a kariérou.",
+    "poster": "la-la-land.jpg",
+    "featured": false
+  },
+  {
+    "id": 13,
+    "title": "Príchod",
+    "originalTitle": "Arrival",
+    "year": 2016,
+    "genres": [
+      "Sci-fi",
+      "Dráma"
+    ],
+    "duration": 116,
+    "rating": 7.9,
+    "director": "Denis Villeneuve",
+    "cast": [
+      "Amy Adams",
+      "Jeremy Renner"
+    ],
+    "country": "USA",
+    "description": "Lingvistka sa pokúša nadviazať komunikáciu s mimozemskými návštevníkmi.",
+    "poster": "arrival.jpg",
+    "featured": false
+  },
+  {
+    "id": 14,
+    "title": "Marťan",
+    "originalTitle": "The Martian",
+    "year": 2015,
+    "genres": [
+      "Sci-fi",
+      "Dobrodružný"
+    ],
+    "duration": 144,
+    "rating": 8.0,
+    "director": "Ridley Scott",
+    "cast": [
+      "Matt Damon",
+      "Jessica Chastain"
+    ],
+    "country": "USA",
+    "description": "Astronaut musí prežiť na Marse a nájsť spôsob návratu domov.",
+    "poster": "the-martian.jpg",
+    "featured": false
+  },
+  {
+    "id": 15,
+    "title": "Grandhotel Budapešť",
+    "originalTitle": "The Grand Budapest Hotel",
+    "year": 2014,
+    "genres": [
+      "Komédia",
+      "Dobrodružný"
+    ],
+    "duration": 99,
+    "rating": 8.1,
+    "director": "Wes Anderson",
+    "cast": [
+      "Ralph Fiennes",
+      "Tony Revolori"
+    ],
+    "country": "USA, Nemecko",
+    "description": "Hotelový správca a jeho pomocník sa zapletú do sporu o dedičstvo.",
+    "poster": "grand-budapest.jpg",
+    "featured": false
+  },
+  {
+    "id": 16,
+    "title": "Coco",
+    "originalTitle": "Coco",
+    "year": 2017,
+    "genres": [
+      "Animovaný",
+      "Dobrodružný"
+    ],
+    "duration": 105,
+    "rating": 8.4,
+    "director": "Lee Unkrich",
+    "cast": [
+      "Anthony Gonzalez",
+      "Gael García Bernal"
+    ],
+    "country": "USA",
+    "description": "Chlapec túžiaci po hudobnej kariére objavuje históriu svojej rodiny.",
+    "poster": "coco.jpg",
+    "featured": false
+  },
+  {
+    "id": 17,
+    "title": "V hlave",
+    "originalTitle": "Inside Out",
+    "year": 2015,
+    "genres": [
+      "Animovaný",
+      "Komédia"
+    ],
+    "duration": 95,
+    "rating": 8.1,
+    "director": "Pete Docter",
+    "cast": [
+      "Amy Poehler",
+      "Phyllis Smith"
+    ],
+    "country": "USA",
+    "description": "Emócie mladého dievčaťa sa vyrovnávajú so zmenami v jej živote.",
+    "poster": "inside-out.jpg",
+    "featured": false
+  },
+  {
+    "id": 18,
+    "title": "Spider-Man: Paralelné svety",
+    "originalTitle": "Spider-Man: Into the Spider-Verse",
+    "year": 2018,
+    "genres": [
+      "Animovaný",
+      "Akčný"
+    ],
+    "duration": 117,
+    "rating": 8.4,
+    "director": "Bob Persichetti, Peter Ramsey, Rodney Rothman",
+    "cast": [
+      "Shameik Moore",
+      "Jake Johnson"
+    ],
+    "country": "USA",
+    "description": "Miles Morales objavuje svoje schopnosti a stretáva hrdinov z iných svetov.",
+    "poster": "spider-verse.jpg",
+    "featured": false
+  },
+  {
+    "id": 19,
+    "title": "Na nože",
+    "originalTitle": "Knives Out",
+    "year": 2019,
+    "genres": [
+      "Krimi",
+      "Komédia"
+    ],
+    "duration": 130,
+    "rating": 7.9,
+    "director": "Rian Johnson",
+    "cast": [
+      "Daniel Craig",
+      "Ana de Armas"
+    ],
+    "country": "USA",
+    "description": "Detektív vyšetruje záhadnú smrť úspešného spisovateľa.",
+    "poster": "knives-out.jpg",
+    "featured": false
+  },
+  {
+    "id": 20,
+    "title": "Truman Show",
+    "originalTitle": "The Truman Show",
+    "year": 1998,
+    "genres": [
+      "Dráma",
+      "Komédia"
+    ],
+    "duration": 103,
+    "rating": 8.2,
+    "director": "Peter Weir",
+    "cast": [
+      "Jim Carrey",
+      "Laura Linney"
+    ],
+    "country": "USA",
+    "description": "Muž začína pochybovať o prirodzenosti svojho každodenného života.",
+    "poster": "truman-show.jpg",
+    "featured": false
+  },
+  {
+    "id": 21,
+    "title": "Tiché miesto",
+    "originalTitle": "A Quiet Place",
+    "year": 2018,
+    "genres": [
+      "Horor",
+      "Thriller"
+    ],
+    "duration": 90,
+    "rating": 7.5,
+    "director": "John Krasinski",
+    "cast": [
+      "Emily Blunt",
+      "John Krasinski"
+    ],
+    "country": "USA",
+    "description": "Rodina sa snaží prežiť vo svete, kde zvuk priťahuje nebezpečné tvory.",
+    "poster": "a-quiet-place.jpg",
+    "featured": false
+  },
+  {
+    "id": 22,
+    "title": "V zajatí démonov",
+    "originalTitle": "The Conjuring",
+    "year": 2013,
+    "genres": [
+      "Horor"
+    ],
+    "duration": 112,
+    "rating": 7.5,
+    "director": "James Wan",
+    "cast": [
+      "Vera Farmiga",
+      "Patrick Wilson"
+    ],
+    "country": "USA",
+    "description": "Vyšetrovatelia paranormálnych javov pomáhajú rodine v záhadnom dome.",
+    "poster": "the-conjuring.jpg",
+    "featured": false
+  },
+  {
+    "id": 23,
+    "title": "Mad Max: Zbesilá cesta",
+    "originalTitle": "Mad Max: Fury Road",
+    "year": 2015,
+    "genres": [
+      "Akčný",
+      "Dobrodružný"
+    ],
+    "duration": 120,
+    "rating": 8.1,
+    "director": "George Miller",
+    "cast": [
+      "Tom Hardy",
+      "Charlize Theron"
+    ],
+    "country": "Austrália, USA",
+    "description": "Skupina utečencov hľadá slobodu v nehostinnej púštnej krajine.",
+    "poster": "mad-max.jpg",
+    "featured": false
+  },
+  {
+    "id": 24,
+    "title": "Batman",
+    "originalTitle": "The Batman",
+    "year": 2022,
+    "genres": [
+      "Akčný",
+      "Krimi"
+    ],
+    "duration": 176,
+    "rating": 7.8,
+    "director": "Matt Reeves",
+    "cast": [
+      "Robert Pattinson",
+      "Zoë Kravitz"
+    ],
+    "country": "USA",
+    "description": "Batman odhaľuje korupciu v Gothame počas vyšetrovania záhadných zločinov.",
+    "poster": "the-batman.jpg",
+    "featured": false
+  },
+  {
+    "id": 25,
+    "title": "Cesta do fantázie",
+    "originalTitle": "Spirited Away",
+    "year": 2001,
+    "genres": [
+      "Animovaný",
+      "Fantasy"
+    ],
+    "duration": 125,
+    "rating": 8.6,
+    "director": "Hayao Miyazaki",
+    "cast": [
+      "Rumi Hiiragi",
+      "Miyu Irino"
+    ],
+    "country": "Japonsko",
+    "description": "Dievča vstupuje do sveta duchov a snaží sa zachrániť svojich rodičov.",
+    "poster": "spirited-away.jpg",
+    "featured": false
+  }
+]
