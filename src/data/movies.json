@@ -17,7 +17,7 @@
     ],
     "country": "USA",
     "description": "Skupina astronautov sa vydáva hľadať nový domov pre ľudstvo.",
-    "poster": "interstellar.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/yQvGrMoipbRoddT0ZR8tPoR7NfX.jpg",
     "featured": true
   },
   {
@@ -38,7 +38,7 @@
     ],
     "country": "USA",
     "description": "Zlodej tajomstiev dostane úlohu zasadiť myšlienku do cudzieho sna.",
-    "poster": "inception.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/ljsZTbVsrQSqZgWeep2B1QiDKuh.jpg",
     "featured": true
   },
   {
@@ -51,7 +51,7 @@
       "Krimi"
     ],
     "duration": 152,
-    "rating": 9.0,
+    "rating": 9,
     "director": "Christopher Nolan",
     "cast": [
       "Christian Bale",
@@ -59,7 +59,7 @@
     ],
     "country": "USA",
     "description": "Batman čelí Jokerovi, ktorý ohrozuje poriadok v Gothame.",
-    "poster": "the-dark-knight.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/qJ2tW6WMUDux911r6m7haRef0WH.jpg",
     "featured": true
   },
   {
@@ -80,7 +80,7 @@
     ],
     "country": "USA",
     "description": "Paul Atreides sa spája s Fremenmi v boji o budúcnosť Arrakisu.",
-    "poster": "dune-part-two.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/6izwz7rsy95ARzTR3poZ8H6c5pp.jpg",
     "featured": true
   },
   {
@@ -101,7 +101,7 @@
     ],
     "country": "USA",
     "description": "Príbeh fyzika a morálnych dôsledkov jeho vedeckej práce.",
-    "poster": "oppenheimer.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/8Gxv8gSFCU0XGDykEGv7zR1n2ua.jpg",
     "featured": true
   },
   {
@@ -121,7 +121,7 @@
     ],
     "country": "USA",
     "description": "Priateľstvo dvoch väzňov prináša nádej v neľahkých podmienkach.",
-    "poster": "shawshank.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/9cqNxx0GxF0bflZmeSMuL5tnGzr.jpg",
     "featured": false
   },
   {
@@ -142,7 +142,7 @@
     ],
     "country": "USA",
     "description": "Dobrosrdečný muž prežíva významné udalosti americkej histórie.",
-    "poster": "forrest-gump.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/Cw4hIUIAmSYfK9QfaUW5igp9La.jpg",
     "featured": false
   },
   {
@@ -163,7 +163,7 @@
     ],
     "country": "USA",
     "description": "Programátor odhaľuje skutočnú povahu sveta, v ktorom žije.",
-    "poster": "matrix.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/dXNAPwY7VrqMAo51EKhhCJfaGb5.jpg",
     "featured": false
   },
   {
@@ -184,7 +184,7 @@
     ],
     "country": "USA",
     "description": "Bývalý rímsky generál sa stáva gladiátorom a hľadá spravodlivosť.",
-    "poster": "gladiator.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/aDb548BOkFfI4nFm0kx8A3Ezh7H.jpg",
     "featured": false
   },
   {
@@ -205,7 +205,7 @@
     ],
     "country": "Južná Kórea",
     "description": "Osudy chudobnej a bohatej rodiny sa nečakane prepoja.",
-    "poster": "parasite.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/7IiTTgloJzvGI1TAYymCfbfl3vT.jpg",
     "featured": false
   },
   {
@@ -226,7 +226,7 @@
     ],
     "country": "USA",
     "description": "Mladý bubeník sa snaží uspieť pod vedením náročného učiteľa.",
-    "poster": "whiplash.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/7fn624j5lj3xTme2SgiLCeuedmO.jpg",
     "featured": false
   },
   {
@@ -239,7 +239,7 @@
       "Hudobný"
     ],
     "duration": 128,
-    "rating": 8.0,
+    "rating": 8,
     "director": "Damien Chazelle",
     "cast": [
       "Ryan Gosling",
@@ -247,7 +247,7 @@
     ],
     "country": "USA",
     "description": "Herečka a jazzový hudobník hľadajú rovnováhu medzi láskou a kariérou.",
-    "poster": "la-la-land.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/uDO8zWDhfWwoFdKS4fzkUJt0Rf0.jpg",
     "featured": false
   },
   {
@@ -268,7 +268,7 @@
     ],
     "country": "USA",
     "description": "Lingvistka sa pokúša nadviazať komunikáciu s mimozemskými návštevníkmi.",
-    "poster": "arrival.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/pEzNVQfdzYDzVK0XqxERIw2x2se.jpg",
     "featured": false
   },
   {
@@ -281,7 +281,7 @@
       "Dobrodružný"
     ],
     "duration": 144,
-    "rating": 8.0,
+    "rating": 8,
     "director": "Ridley Scott",
     "cast": [
       "Matt Damon",
@@ -289,7 +289,7 @@
     ],
     "country": "USA",
     "description": "Astronaut musí prežiť na Marse a nájsť spôsob návratu domov.",
-    "poster": "the-martian.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/5BHuvQ6p9kfc091Z8RiFNhCwL4b.jpg",
     "featured": false
   },
   {
@@ -310,7 +310,7 @@
     ],
     "country": "USA, Nemecko",
     "description": "Hotelový správca a jeho pomocník sa zapletú do sporu o dedičstvo.",
-    "poster": "grand-budapest.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/eWdyYQreja6JGCzqHWXpWHDrrPo.jpg",
     "featured": false
   },
   {
@@ -331,7 +331,7 @@
     ],
     "country": "USA",
     "description": "Chlapec túžiaci po hudobnej kariére objavuje históriu svojej rodiny.",
-    "poster": "coco.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/6Ryitt95xrO8KXuqRGm1fUuNwqF.jpg",
     "featured": false
   },
   {
@@ -352,7 +352,7 @@
     ],
     "country": "USA",
     "description": "Emócie mladého dievčaťa sa vyrovnávajú so zmenami v jej živote.",
-    "poster": "inside-out.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/2H1TmgdfNtsKlU9jKdeNyYL5y8T.jpg",
     "featured": false
   },
   {
@@ -373,7 +373,7 @@
     ],
     "country": "USA",
     "description": "Miles Morales objavuje svoje schopnosti a stretáva hrdinov z iných svetov.",
-    "poster": "spider-verse.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/iiZZdoQBEYBv6id8su7ImL0oCbD.jpg",
     "featured": false
   },
   {
@@ -394,7 +394,7 @@
     ],
     "country": "USA",
     "description": "Detektív vyšetruje záhadnú smrť úspešného spisovateľa.",
-    "poster": "knives-out.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/pThyQovXQrw2m0s9x82twj48Jq4.jpg",
     "featured": false
   },
   {
@@ -415,7 +415,7 @@
     ],
     "country": "USA",
     "description": "Muž začína pochybovať o prirodzenosti svojho každodenného života.",
-    "poster": "truman-show.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/vuza0WqY239yBXOadKlGwJsZJFE.jpg",
     "featured": false
   },
   {
@@ -436,7 +436,7 @@
     ],
     "country": "USA",
     "description": "Rodina sa snaží prežiť vo svete, kde zvuk priťahuje nebezpečné tvory.",
-    "poster": "a-quiet-place.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/nAU74GmpUk7t5iklEp3bufwDq4n.jpg",
     "featured": false
   },
   {
@@ -456,7 +456,7 @@
     ],
     "country": "USA",
     "description": "Vyšetrovatelia paranormálnych javov pomáhajú rodine v záhadnom dome.",
-    "poster": "the-conjuring.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/wVYREutTvI2tmxr6ujrHT704wGF.jpg",
     "featured": false
   },
   {
@@ -477,7 +477,7 @@
     ],
     "country": "Austrália, USA",
     "description": "Skupina utečencov hľadá slobodu v nehostinnej púštnej krajine.",
-    "poster": "mad-max.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/ulcAi4dKpAjHwYGS08vNyx9H6I9.jpg",
     "featured": false
   },
   {
@@ -498,7 +498,7 @@
     ],
     "country": "USA",
     "description": "Batman odhaľuje korupciu v Gothame počas vyšetrovania záhadných zločinov.",
-    "poster": "the-batman.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/74xTEgt7R36Fpooo50r9T25onhq.jpg",
     "featured": false
   },
   {
@@ -519,7 +519,7 @@
     ],
     "country": "Japonsko",
     "description": "Dievča vstupuje do sveta duchov a snaží sa zachrániť svojich rodičov.",
-    "poster": "spirited-away.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/jUo8cNmU400WtZiJss45HNXlQ2e.jpg",
     "featured": false
   }
 ]

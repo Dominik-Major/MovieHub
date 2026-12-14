@@ -11,6 +11,7 @@ const technologies = [
   'Vite',
   'LocalStorage',
 ]
+const tmdbLogo = `${import.meta.env.BASE_URL}images/branding/tmdb-logo.svg`
 </script>
 
 <template>
@@ -64,6 +65,39 @@ const technologies = [
         GitHub repozitár
       </v-btn>
     </v-card>
+    <v-card color="surface" rounded="lg" elevation="0" class="tmdb-card">
+      <h2>Zdroje a autorské práva</h2>
+
+      <a
+        href="https://www.themoviedb.org/"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="tmdb-link"
+      >
+        <img :src="tmdbLogo" alt="The Movie Database (TMDB)" class="tmdb-logo" />
+      </a>
+
+      <p>Filmové plagáty sú poskytované prostredníctvom The Movie Database (TMDB).</p>
+
+      <p>
+        MovieHub je nekomerčný vzdelávací projekt. Autorské práva k filmovým plagátom patria ich
+        príslušným vlastníkom.
+      </p>
+
+      <p class="tmdb-notice">
+        This product uses the TMDB API but is not endorsed or certified by TMDB.
+      </p>
+
+      <v-btn
+        href="https://www.themoviedb.org/"
+        target="_blank"
+        rel="noopener noreferrer"
+        variant="outlined"
+        prepend-icon="mdi-open-in-new"
+      >
+        Navštíviť TMDB
+      </v-btn>
+    </v-card>
   </section>
 </template>
 
@@ -71,5 +105,40 @@ const technologies = [
 .about-text {
   line-height: 1.8;
   color: rgb(var(--v-theme-secondary));
+}
+.tmdb-card {
+  margin-top: 24px;
+  padding: 24px;
+}
+
+.tmdb-card h2 {
+  margin-bottom: 20px;
+}
+
+.tmdb-link {
+  display: inline-block;
+  margin-bottom: 20px;
+}
+
+.tmdb-logo {
+  display: block;
+  width: 180px;
+  max-width: 100%;
+  height: auto;
+}
+
+.tmdb-card p {
+  color: rgb(var(--v-theme-secondary));
+  line-height: 1.8;
+  margin-bottom: 12px;
+}
+
+.tmdb-notice {
+  font-style: italic;
+  font-size: 0.9rem;
+}
+
+.tmdb-card .v-btn {
+  margin-top: 8px;
 }
 </style>

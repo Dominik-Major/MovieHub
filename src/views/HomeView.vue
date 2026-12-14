@@ -1,32 +1,123 @@
 <script setup lang="ts">
+import { computed } from 'vue'
+
 import { useMovieStore } from '../stores/movies'
 
+import MovieHero from '../components/MovieHero.vue'
+import MovieGrid from '../components/MovieGrid.vue'
+
 const movieStore = useMovieStore()
+
+const heroMovie = computed(() => movieStore.featuredMovies[0] ?? movieStore.movies[0])
 </script>
 
 <template>
-  <v-container class="py-10">
-    <h1 class="text-h3 font-weight-bold mb-4">MovieHub</h1>
+  <div class="page-container">
+    <MovieHero v-if="heroMovie" :movie="heroMovie" />
 
-    <p class="mb-2">Počet filmov: {{ movieStore.movies.length }}</p>
+    <section class="movie-section">
+      <div class="section-header">
+        <div>
+          <h2 class="section-title">Odporúčané filmy</h2>
 
-    <p class="mb-2">Odporúčané filmy: {{ movieStore.featuredMovies.length }}</p>
+          <p class="section-description">Filmy, ktoré by ti nemali uniknúť.</p>
+        </div>
 
-    <p class="mb-6">Počet žánrov: {{ movieStore.genres.length }}</p>
+        <v-btn to="/movies" color="primary" variant="text" append-icon="mdi-arrow-right">
+          Všetky filmy
+        </v-btn>
+      </div>
 
-    <h2 class="text-h5 mb-4">Najlepšie hodnotené filmy</h2>
+      <MovieGrid :movies="movieStore.featuredMovies" />
+    </section>
 
-    <v-list>
-      <v-list-item
-        v-for="movie in movieStore.topRatedMovies"
-        :key="movie.id"
-        :title="movie.title"
-        :subtitle="`${movie.year} | ${movie.genres.join(', ')}`"
-      >
-        <template #append>
-          <v-chip color="amber"> {{ movie.rating.toFixed(1) }} / 10 </v-chip>
-        </template>
-      </v-list-item>
-    </v-list>
-  </v-container>
+    <section class="movie-section">
+      <div class="section-header">
+        <div>
+          <h2 class="section-title">Najlepšie hodnotené filmy</h2>
+
+          <p class="section-description">Najvyššie hodnotené filmy v našom katalógu.</p>
+        </div>
+
+        <v-btn to="/movies" color="primary" variant="text" append-icon="mdi-arrow-right">
+          Všetky filmy
+        </v-btn>
+      </div>
+
+      <MovieGrid :movies="movieStore.topRatedMovies" />
+    </section>
+
+    <section class="catalog-banner">
+      <v-icon icon="mdi-movie-search-outline" color="primary" size="48" />
+
+      <h2>Objav svoj ďalší obľúbený film</h2>
+
+      <p>
+        Prehliadaj {{ movieStore.movies.length }} filmov z {{ movieStore.genres.length }} rôznych
+        žánrov.
+      </p>
+
+      <v-btn to="/movies" color="primary" size="large" append-icon="mdi-arrow-right">
+        Prehliadať katalóg
+      </v-btn>
+    </section>
+  </div>
 </template>
+
+<style scoped>
+.movie-section {
+  margin-top: 48px;
+}
+
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.section-title {
+  font-size: 1.6rem;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.section-description {
+  color: rgb(var(--v-theme-secondary));
+  font-size: 0.9rem;
+}
+
+.catalog-banner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  text-align: center;
+  margin: 48px 0 16px;
+  padding: 40px 24px;
+  background: rgb(var(--v-theme-surface));
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: 12px;
+}
+
+.catalog-banner p {
+  color: rgb(var(--v-theme-secondary));
+}
+
+@media (max-width: 600px) {
+  .section-header {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .section-title {
+    font-size: 1.3rem;
+  }
+
+  .movie-section {
+    margin-top: 32px;
+  }
+}
+</style>

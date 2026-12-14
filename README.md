@@ -40,3 +40,30 @@ npm run dev
 ```sh
 npm run build
 ```
+
+## Filmové plagáty – TMDB
+
+Filmové plagáty sú získavané prostredníctvom
+[The Movie Database (TMDB)](https://www.themoviedb.org/).
+
+Projekt využíva TMDB API na získanie URL adries
+filmových plagátov pomocou vývojárskeho skriptu.
+
+Samotná aplikácia načítava obrázky z TMDB CDN
+a nevyžaduje API kľúč ani vlastný backend.
+
+### Aktualizácia plagátov
+
+1. Vytvorte súbor `.env.local` v koreňovom priečinku.
+2. Pridajte premennú `TMDB_API_KEY` s vlastným API kľúčom.
+3. Spustite príkaz `npm run fetch:posters`.
+
+API kľúč nie je súčasťou verejného repozitára.
+
+### Attribution
+
+This product uses the TMDB API but is not endorsed or certified by TMDB.
+
+MovieHub je nekomerčný vzdelávací projekt.
+Autorské práva k filmovým plagátom patria
+ich príslušným vlastníkom.
