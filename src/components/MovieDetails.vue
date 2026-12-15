@@ -3,6 +3,7 @@ import type { Movie } from '../types/movie'
 import { getMoviePoster } from '../utils/movieImage'
 import MovieRating from './MovieRating.vue'
 import FavoriteButton from './FavoriteButton.vue'
+import UserRating from './UserRating.vue'
 
 defineProps<{
   movie: Movie
@@ -89,6 +90,9 @@ defineProps<{
           <span>{{ actor }}</span>
         </div>
       </div>
+      <v-divider class="my-6" />
+
+      <UserRating :movie-id="movie.id" />
     </div>
   </div>
 </template>
