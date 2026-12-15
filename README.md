@@ -1,69 +1,85 @@
-# moviehub_project
+# MovieHub
 
-This template should help get you started developing with Vue 3 in Vite.
+MovieHub je moderná webová aplikácia určená na prehliadanie filmov, vyhľadávanie filmových informácií, vytváranie zoznamu obľúbených filmov a ich hodnotenie.
 
-## Recommended IDE Setup
+Projekt vznikol ako semestrálny projekt z predmetu Frontendové technológie.
 
-[VS Code](https://code.visualstudio.com/) + [Vue (Official)](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
+## Funkcionalita
 
-## Recommended Browser Setup
+- Domovská stránka s odporúčanými a najlepšie hodnotenými filmami.
+- Filmový katalóg obsahujúci 25 filmov.
+- Vyhľadávanie filmov podľa názvu.
+- Filtrovanie podľa žánru a roku vydania.
+- Zoraďovanie filmov.
+- Detail filmu s opisom, základnými informáciami, réžiou a hereckým obsadením.
+- Odporúčanie podobných filmov.
+- Pridávanie a odstraňovanie obľúbených filmov.
+- Používateľské hodnotenie filmov na stupnici od 1 do 10.
+- Prehľad vlastných hodnotení a ich priemer.
+- Perzistentné ukladanie používateľských údajov.
+- Responzívny dizajn.
 
-- Chromium-based browsers (Chrome, Edge, Brave, etc.):
-  - [Vue.js devtools](https://chromewebstore.google.com/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbpd)
-  - [Turn on Custom Object Formatter in Chrome DevTools](http://bit.ly/object-formatters)
-- Firefox:
-  - [Vue.js devtools](https://addons.mozilla.org/en-US/firefox/addon/vue-js-devtools/)
-  - [Turn on Custom Object Formatter in Firefox DevTools](https://fxdx.dev/firefox-devtools-custom-object-formatters/)
+## Použité technológie
 
-## Type Support for `.vue` Imports in TS
+- Vue.js 3
+- Composition API
+- TypeScript
+- Vue Router
+- Pinia
+- Vuetify
+- HTML5
+- CSS3
+- Vite
+- LocalStorage
+- TMDB API
 
-TypeScript cannot handle type information for `.vue` imports by default, so we replace the `tsc` CLI with `vue-tsc` for type checking. In editors, we need [Volar](https://marketplace.visualstudio.com/items?itemName=Vue.volar) to make the TypeScript language service aware of `.vue` types.
+## Inštalácia a spustenie
 
-## Customize configuration
+Naklonovanie repozitára:
 
-See [Vite Configuration Reference](https://vite.dev/config/).
+    git clone https://github.com/Dominik-Major/MovieHub.git
+    cd MovieHub
 
-## Project Setup
+Inštalácia závislostí:
 
-```sh
-npm install
-```
+    npm install
 
-### Compile and Hot-Reload for Development
+Spustenie vývojového servera:
 
-```sh
-npm run dev
-```
+    npm run dev
 
-### Type-Check, Compile and Minify for Production
+Kontrola TypeScript typov:
 
-```sh
-npm run build
-```
+    npm run type-check
 
-## Filmové plagáty – TMDB
+Vytvorenie produkčnej verzie:
 
-Filmové plagáty sú získavané prostredníctvom
-[The Movie Database (TMDB)](https://www.themoviedb.org/).
+    npm run build
 
-Projekt využíva TMDB API na získanie URL adries
-filmových plagátov pomocou vývojárskeho skriptu.
+## Architektúra aplikácie
 
-Samotná aplikácia načítava obrázky z TMDB CDN
-a nevyžaduje API kľúč ani vlastný backend.
+Aplikácia využíva komponentovú architektúru frameworku Vue.js a Composition API.
 
-### Aktualizácia plagátov
+Navigácia medzi jednotlivými podstránkami je zabezpečená pomocou Vue Router. Správa globálneho stavu je realizovaná pomocou Pinia.
 
-1. Vytvorte súbor `.env.local` v koreňovom priečinku.
-2. Pridajte premennú `TMDB_API_KEY` s vlastným API kľúčom.
-3. Spustite príkaz `npm run fetch:posters`.
+Filmové údaje sú uložené v lokálnom JSON súbore. Obľúbené filmy a používateľské hodnotenia sú ukladané do LocalStorage, vďaka čomu zostávajú zachované aj po obnovení stránky.
 
-API kľúč nie je súčasťou verejného repozitára.
+Aplikácia nevyžaduje vlastný backend ani databázový server.
 
-### Attribution
+## Zdroje a autorské práva
+
+Filmové plagáty sú poskytované prostredníctvom The Movie Database (TMDB).
+
+https://www.themoviedb.org/
 
 This product uses the TMDB API but is not endorsed or certified by TMDB.
 
-MovieHub je nekomerčný vzdelávací projekt.
-Autorské práva k filmovým plagátom patria
-ich príslušným vlastníkom.
+MovieHub je nekomerčný vzdelávací projekt. Autorské práva k filmovým plagátom patria ich príslušným vlastníkom.
+
+## Autor
+
+Dominik Major
+
+Predmet: Frontendové technológie
+
+Rok: 2026
