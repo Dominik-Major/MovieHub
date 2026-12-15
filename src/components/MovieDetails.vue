@@ -2,6 +2,7 @@
 import type { Movie } from '../types/movie'
 import { getMoviePoster } from '../utils/movieImage'
 import MovieRating from './MovieRating.vue'
+import FavoriteButton from './FavoriteButton.vue'
 
 defineProps<{
   movie: Movie
@@ -26,6 +27,7 @@ defineProps<{
           </div>
         </template>
       </v-img>
+      <FavoriteButton :movie-id="movie.id" class="mt-4" />
     </div>
 
     <div class="detail-content">

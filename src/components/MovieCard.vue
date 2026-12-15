@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import type { Movie } from '../types/movie'
 import { getMoviePoster } from '../utils/movieImage'
+import FavoriteButton from './FavoriteButton.vue'
 
 defineProps<{
   movie: Movie
@@ -8,58 +9,61 @@ defineProps<{
 </script>
 
 <template>
-  <v-card
-    :to="{
-      name: 'movie-detail',
-      params: { id: movie.id },
-    }"
-    color="surface"
-    rounded="lg"
-    elevation="0"
-    class="movie-card"
-  >
-    <div class="poster-wrapper">
-      <v-img
-        :src="getMoviePoster(movie.poster)"
-        :alt="movie.title"
-        :aspect-ratio="2 / 3"
-        cover
-        class="movie-poster"
-      >
-        <template #error>
-          <div class="poster-placeholder">
-            <v-icon icon="mdi-movie-outline" size="64" color="secondary" />
+  <div class="movie-card-wrapper">
+    <v-card
+      :to="{
+        name: 'movie-detail',
+        params: { id: movie.id },
+      }"
+      color="surface"
+      rounded="lg"
+      elevation="0"
+      class="movie-card"
+    >
+      <div class="poster-wrapper">
+        <v-img
+          :src="getMoviePoster(movie.poster)"
+          :alt="movie.title"
+          :aspect-ratio="2 / 3"
+          cover
+          class="movie-poster"
+        >
+          <template #error>
+            <div class="poster-placeholder">
+              <v-icon icon="mdi-movie-outline" size="64" color="secondary" />
 
-            <span>{{ movie.title }}</span>
-          </div>
-        </template>
-      </v-img>
+              <span>{{ movie.title }}</span>
+            </div>
+          </template>
+        </v-img>
 
-      <div class="rating-badge">
-        <v-icon icon="mdi-star" color="primary" size="17" />
+        <div class="rating-badge">
+          <v-icon icon="mdi-star" color="primary" size="17" />
 
-        <span>{{ movie.rating.toFixed(1) }}</span>
-      </div>
-    </div>
-
-    <div class="movie-info">
-      <h3 class="movie-title" :title="movie.title">
-        {{ movie.title }}
-      </h3>
-
-      <div class="movie-meta">
-        <span>{{ movie.year }}</span>
-
-        <span>•</span>
-
-        <span>{{ movie.duration }} min</span>
+          <span>{{ movie.rating.toFixed(1) }}</span>
+        </div>
       </div>
 
-      <p class="movie-genres">
-        {{ movie.genres.join(' / ') }}
-      </p>
-    </div>
-  </v-card>
+      <div class="movie-info">
+        <h3 class="movie-title" :title="movie.title">
+          {{ movie.title }}
+        </h3>
+
+        <div class="movie-meta">
+          <span>{{ movie.year }}</span>
+
+          <span>•</span>
+
+          <span>{{ movie.duration }} min</span>
+        </div>
+
+        <p class="movie-genres">
+          {{ movie.genres.join(' / ') }}
+        </p>
+      </div>
+    </v-card>
+    <FavoriteButton :movie-id="movie.id" compact class="favorite-button" />
+  </div>
 </template>
 
 <style scoped>
@@ -148,5 +152,20 @@ defineProps<{
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap;
+}
+.movie-card-wrapper {
+  position: relative;
+  height: 100%;
+}
+
+.favorite-button {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  z-index: 2;
+}
+
+.movie-card-wrapper:hover .favorite-button {
+  transform: translateY(-5px);
 }
 </style>
